@@ -1,0 +1,92 @@
+:root{color-scheme:light;--ink:#162127;--soft:#46565d;--line:#d9e0e2;--accent:#235f6c;--wash:#f2f6f6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;color:var(--ink);background:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.6;font-size:1.04rem}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #168aa3;outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(100% - 3.2rem,64rem);margin-inline:auto}
+.skip{position:absolute;top:-5rem;left:1rem;z-index:5;background:white;padding:.5rem}.skip:focus{top:0}
+.topbar{border-bottom:1px solid var(--line)}
+.bar,nav,.actions,footer{display:flex;align-items:center}
+.bar,footer{justify-content:space-between}
+.bar{min-height:3.8rem}
+.wordmark{font-weight:850;letter-spacing:-.065em;font-size:1.35rem}
+nav{gap:1.7rem;font-size:.91rem;font-weight:550;color:var(--soft)}
+nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:.25rem}
+.intro{text-align:center;padding:clamp(2.4rem,5.6vw,4.8rem) 0 clamp(1.9rem,4vw,3.3rem)}
+.eyebrow,.overline{font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;font-weight:720}
+.eyebrow{color:var(--accent);margin:0 0 1rem}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.13;letter-spacing:-.043em}
+h1{font-size:clamp(2.15rem,4.45vw,3.6rem);font-weight:675;text-wrap:balance}
+h1 span{display:block}
+.authors{margin:1.15rem auto 0;color:var(--soft);font-size:1.08rem;line-height:1.6;text-wrap:balance}
+.authors span{white-space:nowrap}
+.affiliations{margin:.38rem auto 0;color:var(--soft);font-size:.92rem;line-height:1.55}
+.affiliations span{font-size:.88rem}
+.actions{flex-wrap:wrap;justify-content:center;gap:.65rem;margin-top:1.6rem}
+.button{display:inline-flex;align-items:center;gap:.55rem;background:var(--ink);color:white;border:1px solid var(--ink);border-radius:2rem;font-size:.94rem;font-weight:600;padding:.48rem 1.1rem}
+.button span{font-size:.75rem}.button:hover{background:#2e444b}
+.secondary{background:white;color:var(--ink);border-color:#c4cccf}.secondary:hover{background:var(--wash)}
+.media{aspect-ratio:16/9;position:relative;width:100%;overflow:hidden;background:black;border-radius:.65rem}
+video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
+.cover{position:absolute;inset:0;border:0;width:100%;height:100%;cursor:pointer;background:#000 url('assets/poster.jpg') center/cover no-repeat;text-align:left;color:white;font:inherit}
+.cover:focus-visible{outline-offset:-6px}
+.cover-text{position:absolute;top:18%;left:6.5%;display:grid;gap:.5rem}
+.cover .overline{color:#a6c5c9}
+.cover strong{font-size:clamp(1.7rem,4.55vw,3.9rem);line-height:1.13;letter-spacing:-.05em;font-weight:610}
+.play{display:inline-flex;align-items:center;gap:.6rem;font-size:.92rem;margin-top:.65rem}
+.play i{display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;border:1px solid #96b0b5;font-style:normal;font-size:.73rem;padding-left:1px}
+.cover:hover .play i{color:#10242a;background:white}
+.play b{color:#a6c5c9}
+.feature figcaption,.windgrid figcaption,.note{color:var(--soft);font-size:.9rem;line-height:1.5}
+.feature figcaption{text-align:center;margin:.85rem auto 0}
+.feature{margin-bottom:clamp(2.6rem,5vw,4.5rem)}
+.band{background:var(--wash);padding:clamp(2.5rem,5vw,4.3rem) 0}
+h2{font-weight:675;font-size:clamp(2rem,3.8vw,3rem)}
+h3{font-weight:675;font-size:1.48rem}
+.sectionhead{text-align:center}
+.sectionhead p{max-width:47rem;margin:1.15rem auto 0;color:var(--soft)}
+.pipeline{background:white;margin:1.8rem 0 0;padding:clamp(.7rem,2vw,1.6rem);border:1px solid var(--line);border-radius:.6rem}
+img{display:block;width:100%;height:auto}
+figure a{display:block}figure a:has(img){cursor:zoom-in}
+.narrow{max-width:48rem}
+.abstract{padding:clamp(2.6rem,6vw,5rem) 0}
+.abstract h2{text-align:center;margin:0 0 1.5rem}
+.abstract p{line-height:1.8}
+.results{border-top:1px solid var(--line);padding:clamp(2.6rem,5vw,4.5rem) 0}
+.comparison,.resultgrid,.windgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.25rem)}
+.comparison{margin-top:2.5rem;align-items:center}
+.comparison-copy p,.resultgrid figcaption p{color:var(--soft);margin-top:.7rem}
+table{border-collapse:collapse;font-size:.96rem;line-height:1.4;width:100%;font-variant-numeric:tabular-nums}
+caption{text-align:left;font-weight:600;margin-bottom:.7rem}
+th,td{text-align:right;padding:.52rem .6rem;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}
+thead{color:var(--soft);font-size:.88rem}
+tbody th{font-weight:510}
+.ours{background:#e9f3f2;color:#174f5a}.ours th,.ours td{font-weight:700}
+.note{font-size:.82rem;margin-top:.45rem}
+.resultgrid,.wind-heading{margin-top:3rem}
+.plot{height:clamp(13rem,24vw,18.6rem);display:flex;align-items:center;justify-content:center;padding:1rem;border:1px solid var(--line);border-radius:.55rem}
+.plot a,.windgrid figure a{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.plot img,.windgrid img{max-height:100%;object-fit:contain}
+.resultgrid figcaption{margin-top:1.1rem}
+.windgrid{margin-top:1.2rem}
+.windgrid figure a{height:clamp(15rem,31vw,23rem);padding:1rem;border:1px solid var(--line);border-radius:.55rem}
+.windgrid figcaption{margin-top:.85rem}
+footer{border-top:1px solid var(--line);padding-block:1.4rem 2.1rem;gap:1rem;font-size:.87rem;color:var(--soft)}
+footer a{white-space:nowrap}
+@media(max-width:680px){
+  .wrap{width:calc(100% - 2.1rem)}
+  .bar{min-height:3.2rem}nav{gap:1rem}
+  h1 span{display:inline}.eyebrow{font-size:.71rem}
+  .comparison,.resultgrid,.windgrid{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+  .resultgrid,.wind-heading{margin-top:2.1rem}
+  .cover-text{top:12%}.cover .overline{font-size:.65rem}.cover-text{gap:.18rem}
+  .play{margin-top:.35rem;font-size:.79rem}.play i{width:1.65rem;height:1.65rem}
+  .plot,.windgrid figure a{height:auto}.plot img{max-height:18rem}.windgrid img{max-height:21rem}
+  .comparison{margin-top:1.6rem}
+  .abstract p{line-height:1.7}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
